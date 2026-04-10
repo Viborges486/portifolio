@@ -1,0 +1,35 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Menu Financeiro</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div class="ion-text-center">
+    <h2>O que deseja fazer?</h2>
+  </div>
+
+  <ion-list lines="none">
+    <!-- Abre o formulário; os dados salvos vão para o CadastroService -->
+    <ion-button expand="block" color="secondary" class="ion-margin-bottom" (click)="navegar('cadastro')">
+      Cadastro (Cliente/Fornecedor)
+    </ion-button>
+
+    <!-- Abre a página que lê a mesma lista do serviço (outra rota/tela) -->
+    <ion-button expand="block" color="secondary" fill="outline" class="ion-margin-bottom" (click)="navegar('lista-cadastros')">
+      Lista Clientes / Fornecedores
+    </ion-button>
+
+    <ion-button expand="block" color="success" class="ion-margin-bottom" (click)="navegar('receber')">
+      Contas a Receber
+    </ion-button>
+
+    <ion-button expand="block" color="warning" class="ion-margin-bottom" (click)="navegar('pagar')">
+      Contas a Pagar
+    </ion-button>
+  </ion-list>
+
+  <ion-button expand="block" fill="clear" color="medium" (click)="navegar('login')">
+    Sair
+  </ion-button>
+</ion-content>
